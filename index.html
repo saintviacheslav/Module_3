@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>My gallery</title>
+  </head>
+  <body>
+    <div class="form-container">
+      <input type="text" id="imageName" placeholder="Image name" />
+      <input type="file" id="imageFile" accept="image/*" />
+      <button id="addBtn">Add to Gallery</button>
+    </div>
+
+    <main>
+      <section class="gallery" id="gallery">
+        <div class="images-list" id="imagesList"></div>
+      </section>
+      <div class="resizer" id="resizer"></div>
+      <section class="preview" id="preview">
+        <button class="close-btn" id="closeBtn">╳</button>
+        <div class="nav-buttons">
+          <button class="nav-btn" id="prevBtn">←</button>
+          <button class="nav-btn" id="nextBtn">→</button>
+        </div>
+      </section>
+    </main>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+    <div class="drag-info" id="dragInfo"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
